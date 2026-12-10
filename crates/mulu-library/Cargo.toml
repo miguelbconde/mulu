@@ -19,7 +19,7 @@ rusqlite = { version = "=0.43.0", features = ["bundled"] }
 # build through Tauri.
 sha2 = "=0.11.1"
 serde = { version = "=1.0.229", features = ["derive"] }
-serde_json = "=1.0.154"
+serde_json = "=1.0.157"
 
 [dev-dependencies]
 tempfile = "=3.27.0"
